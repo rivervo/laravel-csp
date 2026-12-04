@@ -1,6 +1,6 @@
 [package]
 name = "laravel-csp"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -12,7 +12,7 @@ categories = ["web-programming", "web-programming::http-server"]
 include = ["src/**", "Cargo.toml", "README.md", "LICENSE.md", "CHANGELOG.md", "rustfmt.toml"]
 
 [dependencies]
-laravel-rust = { version = "0.1.4", default-features = false }
+laravel-rust = { version = "0.2", default-features = false }
 
 [dev-dependencies]
-laravel-rust = { version = "0.1.4", default-features = false, features = ["minijinja"] }
+laravel-rust = { version = "0.2", default-features = false, features = ["minijinja"] }
