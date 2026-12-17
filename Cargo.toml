@@ -12,7 +12,7 @@ categories = ["web-programming", "web-programming::http-server"]
 include = ["src/**", "Cargo.toml", "README.md", "LICENSE.md", "CHANGELOG.md", "rustfmt.toml"]
 
 [dependencies]
-laravel-rust = { version = "0.3", default-features = false }
+laravel-rust = { version = ">=0.3, <1", default-features = false }
 
 [dev-dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["minijinja"] }
+laravel-rust = { version = ">=0.3, <1", default-features = false, features = ["minijinja"] }
